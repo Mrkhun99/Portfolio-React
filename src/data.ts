@@ -186,7 +186,7 @@ export const projects: Project[] = [
   {
     title: "Tver Task",
     // logo: "/Demo/Tver_Task/Tver_Task_Logo.bmp",
-    image: "/Demo/Tver_Task/Tver_Task_Logo.bmp",
+    image: "/Demo/Tver_Task/Tver_Task_Logo.png",
     subtitle: "Capstone Project II",
     role: "Frontend Developer & UI Designer",
     period: "Oct – Dec 2025",

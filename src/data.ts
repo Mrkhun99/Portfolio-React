@@ -92,7 +92,12 @@ export const languages = [
   { name: "English", level: "Upper-Intermediate", percent: 75 },
 ];
 
-export type Links = { demo?: string; video?: string; code?: string };
+export type Links = {
+  demo?: string;
+  video?: string;
+  code?: string;
+  full_demonstration?: string;
+};
 
 export type Experience = {
   company: string;
@@ -114,7 +119,8 @@ export const experiences: Experience[] = [
       "Identified, documented, and reported defects during system testing.",
       "Participated in manual and automated testing activities throughout the software development lifecycle.",
     ],
-    tags: ["API Testing", "Test Cases", "Automation", "SDLC"],
+    tags: ["API Testing", "Test Cases"],
+    // , "Automation", "SDLC"
     // Paste URLs here — a button only appears for links that are filled in.
     links: { demo: "", video: "", code: "" },
   },
@@ -140,14 +146,19 @@ export type Project = {
   role: string;
   period: string;
   description: string;
-  points: string[];
+  // points: string[];
   tags: string[];
   links?: Links;
+  image: string;
+  logo?: string;
+  technologies?: string[];
 };
 
 export const projects: Project[] = [
   {
     title: "Smart Sched",
+    // logo: "/Demo/Smart_Sched/Logo.png",
+    image: "/Demo/Smart_Sched/Logo.png",
     subtitle: "Capstone Project I",
     role: "Frontend Developer & UI Designer",
     period: "Jul – April 2025",
@@ -155,32 +166,51 @@ export const projects: Project[] = [
       "A team scheduling application developed as my first capstone project at CADT. " +
       "My responsibilities included developing the landing and settings screens. " +
       "I also help the team to designed the user interface and user experience for the application.",
-    points: [
-      "Working with Tailwind and React js",
-      "Be able to help team develop frontend components andpages",
-      "Designing UI/UX for the application",
-    ],
+    // points: [
+    //   "Working with Tailwind and React js",
+    //   "Be able to help team develop frontend components andpages",
+    //   "Designing UI/UX for the application",
+    // ],
     tags: ["Frontend", "UI/UX", "Scrum", "Team Project"],
-    links: { demo: "", video: "", code: "" },
+    technologies: ["React.js", "Express Js", "Tailwind CSS", "Figma"],
+
+    links: {
+      demo: "",
+      // video:
+      //   "https://drive.google.com/file/d/1Yue4Mr6Pr4ei3lvdgjYGgvhenVFw0az_/view?usp=sharing",
+      code: "",
+      full_demonstration:
+        "https://drive.google.com/file/d/1BUTqbigPBL_efR34JcaXTHogkdbup1bG/view?usp=sharing",
+    },
   },
   {
     title: "Tver Task",
+    // logo: "/Demo/Tver_Task/Tver_Task_Logo.bmp",
+    image: "/Demo/Tver_Task/Tver_Task_Logo.bmp",
     subtitle: "Capstone Project II",
     role: "Frontend Developer & UI Designer",
     period: "Oct – Dec 2025",
     description:
-      "A team task-management application built as my second capstone project at CADT." +
-      "My responsibilities included developing the focus screen ." +
-      "",
-    points: [
-      "Developed frontend components and integrated system features.",
-      "Designed UI/UX prototypes and user workflows.",
-      "Collaborated using Scrum methodology.",
-      "Participated in project planning, testing, and feature discussions.",
-    ],
+      "A team task-management application built as my second capstone project at CADT. " +
+      "My responsibilities included developing the focus screen and collaborating with the team to improve the application's overall interface design and user experience.",
+    // points: [
+    //   "Developed frontend components and integrated system features.",
+    //   "Designed UI/UX prototypes and user workflows.",
+    //   "Collaborated using Scrum methodology.",
+    //   "Participated in project planning, testing, and feature discussions.",
+    // ],
     tags: ["Frontend", "UI/UX", "Scrum", "Team Project"],
+    technologies: ["React.js", "Express Js", "Tailwind CSS", "Figma"],
+
     // Paste URLs here — a button only appears for links that are filled in.
-    links: { demo: "", video: "", code: "" },
+    links: {
+      demo: "",
+      // video:
+      // "https://drive.google.com/file/d/1BlqQpSIlZWOog09JYlRx6eud-gONLQUL/view?usp=sharing",
+      code: "",
+      full_demonstration:
+        "https://drive.google.com/file/d/1cL_ixOK82uvxLa6f2YZ6zz1sAQM2Bjee/view?usp=sharing",
+    },
   },
 ];
 

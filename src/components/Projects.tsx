@@ -13,22 +13,19 @@ function Projects() {
         <div className="projects-grid">
           {projects.map((p) => (
             <article key={p.title} className="card project-card reveal">
-              <div className="project-banner" aria-hidden="true">
-                <div className="mock">
-                  <div className="mock-bar">
-                    <i /> <i /> <i />
-                  </div>
-                  <div className="mock-body">
-                    {["To do", "Doing", "Done"].map((col, ci) => (
-                      <div key={col} className="mock-col">
-                        <span>{col}</span>
-                        {Array.from({ length: 3 - ci }, (_, k) => (
-                          <b key={k} />
-                        ))}
-                      </div>
-                    ))}
-                  </div>
-                </div>
+              <div className="project-banner">
+                <img
+                  src={p.image}
+                  alt={p.title}
+                  className="project-cover"
+                />
+                {p.logo && (
+                  <img
+                    src={p.logo}
+                    alt={`${p.title} logo`}
+                    className="project-logo-badge"
+                  />
+                )}
               </div>
               <div className="project-body">
                 <div className="item-head">
@@ -40,16 +37,24 @@ function Projects() {
                   <span className="pill">{p.period}</span>
                 </div>
                 <p>{p.description}</p>
-                <ul className="points">
-                  {p.points.map((pt) => (
-                    <li key={pt}>{pt}</li>
-                  ))}
-                </ul>
-                <ul className="tags">
-                  {p.tags.map((t) => (
-                    <li key={t}>{t}</li>
-                  ))}
-                </ul>
+                <div className="tech-row">
+                  <span className="tech-label">ROLE TYPE</span>
+                  <ul className="tech-tags">
+                    {p.tags.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+                {p.technologies && p.technologies.length > 0 && (
+                  <div className="tech-row">
+                    <span className="tech-label">TECHNOLOGIES</span>
+                    <ul className="tech-tags">
+                      {p.technologies.map((t) => (
+                        <li key={t}>{t}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 <LinkButtons links={p.links} />
               </div>
             </article>
